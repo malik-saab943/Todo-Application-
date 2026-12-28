@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily tasks</p>
+  </header>
+
+  <main>
+    <section class="todo-container">
+      <form class="task-form">
+        <input type="text" placeholder="Enter task title" required>
+        <input type="date" required>
+        <select required>
+          <option value="">Select Priority</option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+
+      <nav class="filters">
+        <button class="active">All</button>
+        <button>Active</button>
+        <button>Completed</button>
+      </nav>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox">
+          <span class="task-title">Complete HTML assignment</span>
+          <span class="priority high">High</span>
+          <span class="due-date">2026-12-28</span>
+          <button>Edit</button>
+          <button class="delete">Delete</button>
+        </li>
+        <li class="task-item">
+          <input type="checkbox">
+          <span class="task-title">Watch CSS tutorial</span>
+          <span class="priority medium">Medium</span>
+          <span class="due-date">2026-12-29</span>
+          <button>Edit</button>
+          <button class="delete">Delete</button>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" checked>
+          <span class="task-title">Buy groceries</span>
+          <span class="priority low">Low</span>
+          <span class="due-date">2026-12-26</span>
+          <button>Edit</button>
+          <button class="delete">Delete</button>
+        </li>
+        <li class="task-item">
+          <input type="checkbox">
+          <span class="task-title">Prepare for quiz</span>
+          <span class="priority high">High</span>
+          <span class="due-date">2026-12-30</span>
+          <button>Edit</button>
+          <button class="delete">Delete</button>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" checked>
+          <span class="task-title">Morning walk</span>
+          <span class="priority low">Low</span>
+          <span class="due-date">2026-12-25</span>
+          <button>Edit</button>
+          <button class="delete">Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Daily Tasks - DigiSkills Exercise</p>
+  </footer>
+</body>
+</html>
