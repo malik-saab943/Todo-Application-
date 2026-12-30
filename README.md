@@ -8,4 +8,11 @@ This is a static Todo Application webpage created for DigiSkills Full Stack Deve
 ## Technologies Used
 - HTML5
 - CSS3
-- Git and GitHub
+  -Git and GitHub
+   ## Features
+- Add new tasks
+- Simple and clean design
+- Responsive layout for mobile and desktop
+
+## How to Use
+Open index.html in your browser and start adding your tasks.
